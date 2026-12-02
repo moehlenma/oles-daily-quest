@@ -1,30 +1,14 @@
-# Ole's Daily Quest – Prototyp 0.1
+OLE'S DAILY QUEST 0.2
 
-## Was enthalten ist
-- Pixel-inspirierte Tagesansicht
-- Montag bis Freitag; Wochenende zunächst ohne Aufgaben
-- Standardaufgaben an Werktagen, Mittwoch mit zwei zusätzlichen Aufgaben
-- Aufgaben abhaken und je 10 XP sammeln
-- Levelanzeige (100 XP je Level)
-- Tagesverlauf mit Datum und Ergebnis
-- Tagespläne bearbeiten und einen Plan auf einen anderen Wochentag kopieren
-- lokale Speicherung im Browser und Offline-Grundfunktion über Service Worker
-
-## Wichtig zur ersten Version
-Die Daten liegen lokal im Browser auf dem jeweiligen Gerät. Es gibt noch keine Synchronisierung mit einem Eltern-iPhone und keinen geschützten Elternbereich. Browserdaten sollten nicht gelöscht werden, da sonst lokale Daten verloren gehen können. Die Tagesvorlagen werden bei Änderungen für neue Tageslisten verwendet; bereits gespeicherte Tage behalten ihren damaligen Aufgabenstand.
-
-## Auf Windows testen
+UPDATE:
 1. ZIP entpacken.
-2. Im Ordner ein Terminal öffnen.
-3. Python installieren, falls noch nicht vorhanden.
-4. `python -m http.server 8000` ausführen.
-5. Am PC `http://localhost:8000` öffnen.
+2. Alle fünf Dateien in das GitHub-Pages-Repository hochladen und alte Dateien überschreiben.
+3. Warten, bis GitHub Pages veröffentlicht hat.
+4. iPhone mit dem Internet verbinden, Safari-Webseite öffnen und neu laden. App vollständig schließen und erneut öffnen.
+5. Falls die alte Version bleibt: Safari-Seite nochmals direkt neu laden und App erneut starten.
 
-## Auf dem iPhone installieren
-Für eine echte PWA-Installation muss der Ordner über eine HTTPS-Adresse veröffentlicht werden (z. B. GitHub Pages).
-1. Dateien in ein GitHub-Repository hochladen und GitHub Pages aktivieren.
-2. Die HTTPS-Adresse auf dem iPhone 12 in Safari öffnen.
-3. Teilen → „Zum Home-Bildschirm“ → Hinzufügen.
-4. Beim ersten Start online öffnen; danach kann die App die Dateien offline zwischenspeichern.
+DATEN: Die Migration übernimmt beim ersten Start v1-Daten aus localStorage-Schlüssel oles-daily-quest-v1 nach oles-daily-quest-v2, sofern v2 noch nicht existiert. Keine Safari-Websitedaten löschen und localStorage nicht leeren. Der neue Service-Worker-Cache heißt oles-daily-quest-v02; der alte App-Cache wird beim Aktivieren entfernt. Die lokalen Fortschrittsdaten bleiben davon getrennt erhalten.
 
-Hinweis: Die mitgelieferten PNG-Icons sind einfache Platzhalter und können später durch ein individuelles Pixel-Art-Appsymbol ersetzt werden.
+PIN: Beim ersten Öffnen des Elternbereichs PIN mit 4-12 Ziffern festlegen. PIN wird als SHA-256-Hash lokal gespeichert. Das ist ein Schutz vor versehentlichen Änderungen, keine hochsichere Zugriffssicherung gegen technisch versierte Personen mit Gerätezugriff.
+
+FUNKTIONEN: Pflichtaufgaben und freiwillige Bonus-Quests; Bonus nach Tagesziel weiter abhaken; Tagesziel zählt nur Pflichtaufgaben; individuelle XP (1-500); 100 XP je Level; Eltern-Editor, Wochentage, Aufgaben hinzufügen/löschen/ändern und Pläne kopieren; Tageshistorie mit Aufgaben-Snapshot; Offline-PWA. Daten liegen lokal auf diesem Gerät, keine Gerätesynchronisierung.

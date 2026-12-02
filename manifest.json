@@ -1,11 +1,11 @@
 {
   "name": "Ole's Daily Quest",
-  "short_name": "Ole's Quest",
-  "description": "Oles tägliche Aufgaben als Pixel-Abenteuer",
+  "short_name": "Daily Quest",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#101d1a",
-  "theme_color": "#172b25",
+  "background_color": "#101a15",
+  "theme_color": "#17251d",
   "icons": [
     {
       "src": "icon-192.png",
